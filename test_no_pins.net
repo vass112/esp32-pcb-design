@@ -1,0 +1,58 @@
+(export (version "E")
+  (design
+    (source "C:\\Users\\DELL\\my-board\\test_no_pins.kicad_sch")
+    (date "2026-06-07T00:50:24+0530")
+    (tool "Eeschema 8.0.7")
+    (sheet (number "1") (name "/") (tstamps "/")
+      (title_block
+        (title "No Pin Inst Test")
+        (company)
+        (rev)
+        (date "2026-06-07")
+        (source "test_no_pins.kicad_sch")
+        (comment (number "1") (value ""))
+        (comment (number "2") (value ""))
+        (comment (number "3") (value ""))
+        (comment (number "4") (value ""))
+        (comment (number "5") (value ""))
+        (comment (number "6") (value ""))
+        (comment (number "7") (value ""))
+        (comment (number "8") (value ""))
+        (comment (number "9") (value "")))))
+  (components
+    (comp (ref "R1")
+      (value "220")
+      (fields
+        (field (name "Footprint"))
+        (field (name "Datasheet"))
+        (field (name "Description")))
+      (libsource (lib "Device") (part "R") (description "Resistor"))
+      (property (name "Sheetname") (value ""))
+      (property (name "Sheetfile") (value "my-board/test_no_pins.kicad_sch"))
+      (property (name "ki_keywords") (value "R res resistor"))
+      (property (name "ki_fp_filters") (value "R_*"))
+      (sheetpath (names "/") (tstamps "/"))
+      (tstamps "24ad1df8-0818-4eb6-ba6f-3d64c12feed9")))
+  (libparts
+    (libpart (lib "Device") (part "R")
+      (description "Resistor")
+      (docs "~")
+      (footprints
+        (fp "R_*"))
+      (fields
+        (field (name "Reference") "R")
+        (field (name "Value") "R")
+        (field (name "Footprint"))
+        (field (name "Datasheet") "~")
+        (field (name "Description") "Resistor"))
+      (pins
+        (pin (num "1") (name "") (type "passive"))
+        (pin (num "2") (name "") (type "passive")))))
+  (libraries
+    (library (logical "Device")
+      (uri "C:\\Program Files\\KiCad\\8.0\\share\\kicad\\symbols\\/Device.kicad_sym")))
+  (nets
+    (net (code "1") (name "/Arduino_D13")
+      (node (ref "R1") (pin "2") (pintype "passive")))
+    (net (code "2") (name "GND")
+      (node (ref "R1") (pin "1") (pintype "passive")))))

@@ -1,0 +1,14 @@
+ERC report (2026-06-07T00:24:41+0530, Encoding UTF8)
+
+***** Sheet /
+[label_dangling]: Label not connected to anything
+    ; error
+    @(50.8000 mm, 54.6100 mm): Label 'ARDUINO_D13'
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(50.8000 mm, 58.4200 mm): Symbol #PWR01 Hidden pin 1 [GND, Power input, Line]
+[lib_symbol_issues]: Symbol 'GND' has been modified in library 'power'
+    ; warning
+    @(50.8000 mm, 58.4200 mm): Symbol #PWR01 [GND]
+
+ ** ERC messages: 3  Errors 2  Warnings 1

@@ -1,0 +1,27 @@
+ERC report (2026-06-07T00:41:46+0530, Encoding UTF8)
+
+***** Sheet /
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(100.0000 mm, 50.8000 mm): Symbol #PWR01 Hidden pin 1 [GND, Power input, Line]
+[lib_symbol_issues]: Symbol 'GND' has been modified in library 'power'
+    ; warning
+    @(100.0000 mm, 50.8000 mm): Symbol #PWR01 [GND]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(50.8000 mm, 50.8000 mm): Horizontal Wire, length 49.2000 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(100.0000 mm, 50.8000 mm): Symbol #PWR01 Hidden pin 1 [GND, Power input, Line]
+[multiple_net_names]: Both GND and TEST_LABEL are attached to the same items; GND will be used in the netlist
+    ; warning
+    @(100.0000 mm, 50.8000 mm): Symbol #PWR01 Hidden pin 1 [GND, Power input, Line]
+    @(50.8000 mm, 50.8000 mm): Label 'TEST_LABEL'
+[label_dangling]: Label not connected to anything
+    ; error
+    @(50.8000 mm, 50.8000 mm): Label 'TEST_LABEL'
+[label_dangling]: Label not connected to anything
+    ; error
+    @(50.8000 mm, 80.0000 mm): Label 'OTHER_LABEL'
+
+ ** ERC messages: 7  Errors 3  Warnings 4

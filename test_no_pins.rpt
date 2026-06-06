@@ -1,0 +1,14 @@
+ERC report (2026-06-07T00:50:24+0530, Encoding UTF8)
+
+***** Sheet /
+[label_dangling]: Label not connected to anything
+    ; error
+    @(71.1200 mm, 115.5700 mm): Label 'Arduino_D13'
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(71.1200 mm, 132.0800 mm): Symbol #PWR01 Hidden pin 1 [GND, Power input, Line]
+[lib_symbol_issues]: Symbol 'GND' has been modified in library 'power'
+    ; warning
+    @(71.1200 mm, 132.0800 mm): Symbol #PWR01 [GND]
+
+ ** ERC messages: 3  Errors 2  Warnings 1

@@ -1,0 +1,16 @@
+** Drc report for my-board.kicad_pcb **
+** Created on 2026-06-07T01:10:45+0530 **
+
+** Found 2 DRC violations **
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(50.0000 mm, 50.0000 mm): Track [/Arduino_D13] on F.Cu, length 10.0000 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(70.0000 mm, 50.0000 mm): Track [GND] on F.Cu, length 10.0000 mm
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **
